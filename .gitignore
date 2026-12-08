@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Testing / IDE
+.pytest_cache/
+.vscode/
+.idea/
+
+# Local caches
+.steambloat_cache.json
